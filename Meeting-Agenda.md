@@ -1,8 +1,9 @@
 # Meeting Minutes 1
 ## Assigned Task
 @Sadia Tahasin
-1. Admin Login
-2. Dashboard
+1. Add Product
+2. Edit/Delete
+3. Price/Price Update
 
 12:38
 
@@ -22,9 +23,8 @@
 
 @Syed Salman Reza
 
-1.1. Add Product
-1. Edit/Delete
-2. Price/Price Update
+1. Admin Login
+2. Dashboard
 3. Product View
 4. Products
 5. View Order
