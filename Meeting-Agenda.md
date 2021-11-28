@@ -33,9 +33,9 @@
 
 # Meeting Minutes 2
 
-###  Date: 25/11/2021
-## Attendances: Sadia Tahsin(ST) Seaum Ibn Zaman(SIZ) Syed Salman Reza(SSR) Sun Debnath (SD) 
-###  Start Time: 9:00 PM End Time: 11:00 PM
+Date: 25/11/2021
+Attendances: Sadia Tahsin(ST) Seaum Ibn Zaman(SIZ) Syed Salman Reza(SSR) Sun Debnath (SD) 
+Start Time: 9:00 PM End Time: 11:00 PM
 ## Decisions
 Talked About Several Software, How they react to our project. How to install. What we'll do is within a week.
 
