@@ -30,3 +30,41 @@
 5. View Order
 6. Order Confirm
 7. Email send to customer
+
+# Meeting Minutes 2
+
+###  Date: 25/11/2021
+## Attendances: Sadia Tahsin(ST) Seaum Ibn Zaman(SIZ) Syed Salman Reza(SSR) Sun Debnath (SD) 
+###  Start Time: 9:00 PM End Time: 11:00 PM
+## Decisions
+Talked About Several Software, How they react to our project. How to install. What we'll do is within a week.
+
+## Actions
+
+Software:
+1. Xampp:  https://www.apachefriends.org/index.html
+2. Node Js:  https://nodejs.org/en/
+3. Composer:  https://getcomposer.org/
+4. Laravel:  In cmd -----------> composer global require laravel/installer
+5. IDE:  Sublime Text
+Laravel Project Create:
+1. Create project:----------------> laravel new digital_product_e-commerce
+2. Start laravel server:----------> php artisan serve
+3.   Database   Create:   Start   Xampp   &&   Create   a   new   database
+[dbName=ecommerce]
+4. Open Project in IDE: VS Code or Sublime Text
+5. Assigning database: Open file name .env && Change database na  
+           DB_DATABASE=[dbName] && Save
+6. For Login/Reg Via Jetstream: --> composer require laravel/jetstream
+7. Install Livewire: -------------> php artisan jetstream:install livewire
+//After running commands table will be auto created for our database
+8. Install npm:-------------------> npm install
+&& ---------------> npm run dev
+9. Migrate into Database: -------> php artisan migrate
+10. Start laravel server: --------> php artisan serve
+
+
+
+
+
+![](https://raw.githubusercontent.com/syed-reza98/digital_product_e-commerce/main/Meeting2.JPG)
