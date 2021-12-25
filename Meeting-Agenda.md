@@ -68,3 +68,14 @@ Laravel Project Create:
 
 
 ![](https://raw.githubusercontent.com/syed-reza98/digital_product_e-commerce/main/Meeting2.JPG)
+
+# Meeting Minutes 3
+
+Date: 25/12/2021
+Attendances: Seaum Ibn Zaman(SIZ) Syed Salman Reza(SSR)
+Start Time: 9:00 PM End Time: 11:00 PM
+## Decisions
+1. Blade Template.
+2. Created Index
+3. Decisions about implementation.
+4. Trello Board Updated
