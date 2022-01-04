@@ -94,7 +94,7 @@ The dependencies are: -
 * GitHub for project marge.
 # System Features
 ## User Case Diagram
-![](https://raw.githubusercontent.com/syed-reza98/digital_product_e-commerce/main/Use%20case%20diagram%20for%20Digital%20Product%20E-commerce.jpg)
+![](https://github.com/syed-reza98/digital_product_e-commerce/blob/main/UI%20&%20Use%20Case/Use%20case%20diagram%20for%20Digital%20Product%20E-commerce.jpg?raw=true)
 ## Other Nonfunctional Requirements
 * User-friendly: This is a user-friendly system where customers can use this very easily.
 * Appearance: People can always access this system except when the server is down.
