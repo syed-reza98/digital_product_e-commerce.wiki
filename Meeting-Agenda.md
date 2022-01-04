@@ -80,4 +80,13 @@ Start Time: 9:00 PM End Time: 11:00 PM
 3. Decisions about implementation of Homepage.
 4. Trello Board Updated
 
+#Meeting Minutes 4
 
+Date: 4/1/2021
+Attendances: Seaum Ibn Zaman(SIZ) Syed Salman Reza(SSR) Sadia Tahasin(ST) Sun Debnath(SD)
+Start Time: 10:30 PM End Time: 11:30 PM
+## Decisions
+1. Discussion About Unit Testing.
+2. Discussion about Project Presentation.
+3. Talked about Overall Project.
+4. Slack/Trell Board Updated.
