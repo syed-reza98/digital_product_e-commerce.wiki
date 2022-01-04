@@ -75,7 +75,9 @@ Date: 25/12/2021
 Attendances: Seaum Ibn Zaman(SIZ) Syed Salman Reza(SSR)
 Start Time: 9:00 PM End Time: 11:00 PM
 ## Decisions
-1. Blade Template.
-2. Created Index
-3. Decisions about implementation.
+1. Discussion about Blade Template.
+2. Modify Index files 
+3. Decisions about implementation of Homepage.
 4. Trello Board Updated
+
+
