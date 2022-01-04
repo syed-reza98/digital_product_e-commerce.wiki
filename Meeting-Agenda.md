@@ -1,4 +1,7 @@
 # Meeting Minutes 1
+Date: 20/11/2021
+Attendances: Sadia Tahsin(ST) Seaum Ibn Zaman(SIZ) Syed Salman Reza(SSR) Sun Debnath (SD) 
+Start Time: 10:00 PM End Time: 11:00 PM
 ## Assigned Task
 | Name             | Task                                                                       |
 |------------------|----------------------------------------------------------------------------|
