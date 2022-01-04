@@ -68,5 +68,6 @@ Start Time: 10:30 PM End Time: 11:30 PM
 ## Decisions
 1. Discussion About Unit Testing.
 2. Discussion about Project Presentation.
-3. Talked about Overall Project.
-4. Slack/Trell Board Updated.
+3. Talked about the Overall Project.
+## Actions
+1. Slack/Trell Board Updated.
